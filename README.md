@@ -1,42 +1,80 @@
-# sv
+# TailwindRuler 📏
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+> An interactive visual measurement playground and spacing canvas for Tailwind CSS layouts. Built with Svelte 5 & Tailwind CSS.
 
-## Creating a project
+## 🚀 Overview
 
-If you're seeing this, you've probably already done this step. Congrats!
+**TailwindRuler** gives developers and designers an interactive, visual environment to inspect, measure, and tweak Tailwind CSS spacing properties—including `margin`, `padding`, `gap`, `border`, `rounded`, `ring`, and dynamic flex layouts—with live pixel (`px`), rem (`rem`), and Tailwind step (`tw`) diagnostics.
 
-```sh
-# create a new project
-npx sv create my-app
+---
+
+## ✨ Features
+
+- 📐 **Visual Measurement Canvas**: Interactive visual ruler and overlay guides for inspecting Tailwind padding (`p-*`), margin (`m-*`), gap (`gap-*`), and border geometries.
+- 🎛️ **Live Control Panel**: Real-time controls to adjust item counts, container dimensions, flex direction, justify/align parameters, ring offsets, and pseudo-elements.
+- 📏 **Multi-Unit Diagnostics**: Switch seamlessly between pixels (`px`), rems (`rem`), and Tailwind spacing steps (`tw`).
+- 🎨 **Backdrop & Filter Carousel**: Interactive carousel demonstrating backdrop blur, brightness, contrast, saturation, and filter effects.
+- 📱 **Responsive Showcase**: Test layout behavior across custom viewport breakpoints (Mobile, Tablet, Desktop) with real-time responsive visualization.
+- ⚡ **Built with Svelte 5**: Powered by Svelte 5 Runes for ultra-responsive reactivity and state management.
+
+---
+
+## 🛠️ Tech Stack
+
+- **Framework**: [Svelte 5](https://svelte.dev/) / [SvelteKit](https://kit.svelte.dev/)
+- **Styling**: [Tailwind CSS v4](https://tailwindcss.com/)
+- **Build Tool**: [Vite](https://vitejs.dev/)
+- **Package Manager**: [pnpm](https://pnpm.io/)
+- **Deployment**: [Netlify](https://www.netlify.com/) (`@sveltejs/adapter-netlify`)
+
+---
+
+## 🚦 Getting Started
+
+### Prerequisites
+
+- Node.js (v18+ recommended)
+- `pnpm`
+
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/shawn/tailwind-ruler.git
+   cd tailwind-ruler
+   ```
+
+2. Install dependencies:
+   ```bash
+   pnpm install
+   ```
+
+### Development
+
+Start the local development server:
+
+```bash
+pnpm dev
 ```
 
-To recreate this project with the same configuration:
+Open [http://localhost:5173](http://localhost:5173) in your browser.
 
-```sh
-# recreate this project
-npx sv@0.16.2 create --template minimal --types ts --add prettier eslint tailwindcss="plugins:typography" better-auth="demo:password" sveltekit-adapter="adapter:auto" mcp="ide:gemini+setup:remote" drizzle="database:postgresql+postgresql:postgres.js+docker:yes" --install npm artsy
+### Production Build
+
+Create a production-ready build:
+
+```bash
+pnpm build
 ```
 
-## Developing
+Preview the production build locally:
 
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
-
-```sh
-npm run dev
-
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
+```bash
+pnpm preview
 ```
 
-## Building
+---
 
-To create a production version of your app:
+## 📄 License
 
-```sh
-npm run build
-```
-
-You can preview the production build with `npm run preview`.
-
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
+MIT
